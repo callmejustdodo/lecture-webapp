@@ -26,7 +26,8 @@
 | 녹화본 (VOD) | **Mux** (A안) | Kollus Enterprise (B안). 견적은 받아 둔다 | 확정 |
 | 라이브 | **LiveKit Cloud** | Amazon IVS real-time | 확정 |
 | 라이브 채팅 | **LiveKit 데이터 채널 + 서버 경유 관리** | Amazon IVS Chat, Ably | 확정 |
-| DB, Redis, 인증 라이브러리 | 아직 조사 안 함 | | M0 착수 전에 정함 |
+| DB · 로그인 · 파일 저장 | **Supabase** | Neon + 앱 안 로그인 라이브러리 | 2026-12-07 위임으로 결정. [4_tech_spec.md](4_tech_spec.md) 2.1절. Redis는 쓰지 않는다 |
+| 분석과 오류 추적 | **PostHog** | Vercel 기본 기능 | 2026-12-07 확정 |
 
 ## 2. 녹화본과 라이브: 두 가지 조합
 

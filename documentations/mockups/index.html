@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoClass 목업 M2</title>
+<link rel="stylesheet" href="mock.css">
+</head>
+<body>
+<div class="pv-bar"><b>DoClass 목업 M2 안내</b><span class="pv-sp"></span><span class="pv-note">예시 데이터로 그린 검토용 화면이에요. 실제 저장, 로그인, 결제는 되지 않아요.</span></div>
+<main class="pv-main">
+<div class="pv-home">
+<h1>DoClass 목업 M2</h1>
+<p class="c2">화면 문서(<a href="../3_user_flow_and_screens.md">3_user_flow_and_screens.md</a>)의 화면 40개를 그렸어요. 왼쪽 목록에서 화면을 고르거나, 아래 흐름을 따라가 보세요.</p>
+
+<h2>보는 방법</h2>
+<ul>
+<li>위쪽 막대에서 <b>PC / 휴대폰</b> 너비를 바꿔 볼 수 있어요.</li>
+<li><b>강조색</b>을 초록, 인디고, 검정으로 바꿔 비교할 수 있어요. 제품 기능이 아니라 검토용 스위치예요.</li>
+<li>화면에 여러 <b>상태</b>가 있으면(예: 얼리버드 진행 중, 모집 마감) 위쪽 막대에 상태 버튼이 나와요.</li>
+<li>화면 안의 버튼과 링크는 다음 화면으로 이어져요.</li>
+<li>이름, 가격, 날짜는 모두 예시예요.</li>
+</ul>
+
+<h2>흐름 1. 발견 → 가입 → 결제 → 강의실</h2>
+<div class="pv-cards">
+<a href="public.html#SCR-P-1"><b>강의 목록</b><small>SCR-P-1</small></a>
+<a href="public.html#SCR-P-2"><b>강의 소개</b><small>SCR-P-2 · 얼리버드, 구매 카드</small></a>
+<a href="public.html#SCR-P-4"><b>로그인</b><small>SCR-P-4</small></a>
+<a href="public.html#SCR-P-5"><b>가입 정보 입력</b><small>SCR-P-5</small></a>
+<a href="student.html#SCR-S-1"><b>결제</b><small>SCR-S-1 · 쿠폰, 금액 내역</small></a>
+<a href="student.html#SCR-S-2"><b>결제 완료</b><small>SCR-S-2</small></a>
+<a href="student.html#SCR-S-4"><b>강의실 홈</b><small>SCR-S-4</small></a>
+</div>
+
+<h2>흐름 2. 수업 듣기: 라이브 → 녹화본 → 질문</h2>
+<div class="pv-cards">
+<a href="student.html#SCR-S-3"><b>내 강의실</b><small>SCR-S-3 · 다음 라이브, 이어 보기</small></a>
+<a href="student.html#SCR-S-6"><b>라이브 시청</b><small>SCR-S-6 · 채팅, 한 기기 제한</small></a>
+<a href="student.html#SCR-S-5"><b>레슨</b><small>SCR-S-5 · 녹화본, 복사 버튼</small></a>
+<a href="student.html#SCR-S-9"><b>질문 작성</b><small>SCR-S-9</small></a>
+<a href="student.html#SCR-S-8"><b>질문 상세</b><small>SCR-S-8</small></a>
+</div>
+
+<h2>흐름 3. 환불</h2>
+<div class="pv-cards">
+<a href="student.html#SCR-S-12"><b>결제 내역</b><small>SCR-S-12</small></a>
+<a href="student.html#SCR-S-13"><b>환불 신청</b><small>SCR-S-13 · 금액 계산, 확인</small></a>
+</div>
+
+<h2>흐름 4. 강사: 초대 → 강의 만들기 → 라이브</h2>
+<div class="pv-cards">
+<a href="admin.html#SCR-A-2"><b>강사 관리 (초대)</b><small>SCR-A-2 · 운영자</small></a>
+<a href="public.html#SCR-P-7"><b>강사 초대 수락</b><small>SCR-P-7</small></a>
+<a href="studio.html#SCR-T-1"><b>스튜디오 홈</b><small>SCR-T-1</small></a>
+<a href="studio.html#SCR-T-2"><b>강의 설정</b><small>SCR-T-2 · 정가, 얼리버드, 환불</small></a>
+<a href="studio.html#SCR-T-3"><b>커리큘럼</b><small>SCR-T-3</small></a>
+<a href="studio.html#SCR-T-4"><b>레슨 편집기</b><small>SCR-T-4</small></a>
+<a href="studio.html#SCR-T-10"><b>쿠폰</b><small>SCR-T-10</small></a>
+<a href="admin.html#SCR-A-3"><b>강의 공개 심사</b><small>SCR-A-3 · 운영자</small></a>
+<a href="studio.html#SCR-T-5"><b>라이브 송출</b><small>SCR-T-5</small></a>
+</div>
+
+<h2>흐름 5. 운영자</h2>
+<div class="pv-cards">
+<a href="admin.html#SCR-A-1"><b>운영자 홈</b><small>SCR-A-1</small></a>
+<a href="admin.html#SCR-A-7"><b>실패 건</b><small>SCR-A-7</small></a>
+<a href="admin.html#SCR-A-5"><b>결제·환불 관리</b><small>SCR-A-5 · 수동 환불</small></a>
+<a href="admin.html#SCR-A-6"><b>매출 집계</b><small>SCR-A-6</small></a>
+<a href="admin.html#SCR-A-9"><b>쿠폰 관리</b><small>SCR-A-9</small></a>
+</div>
+
+<h2>디자인 기준</h2>
+<ul>
+<li>바탕 체계는 원티드 Montage(글자 크기, 간격, 모서리, 컴포넌트 치수)이고, 강의 소개 페이지만 토스 랜딩의 리듬을 따랐어요.</li>
+<li>서체는 Pretendard, 강조색은 짙은 초록 <code>#00804F</code>이에요.</li>
+<li>토스·당근·원티드의 로고, 그래픽, 브랜드 색은 쓰지 않았어요.</li>
+</ul>
+</div>
+</main>
+<script src="mock.js"></script>
+</body>
+</html>

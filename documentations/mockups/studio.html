@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoClass 목업 · 강사 스튜디오</title>
+<link rel="stylesheet" href="mock.css">
+</head>
+<body>
+<div class="pv-bar">
+<b id="pv-title"></b>
+<span class="pv-grp"><span class="pv-lab">너비</span><button type="button" data-vp-btn="d">PC</button><button type="button" data-vp-btn="m">휴대폰</button></span>
+<span class="pv-grp"><span class="pv-lab">강조색</span><button type="button" class="pv-sw" data-acc-btn="green" aria-label="초록"><i style="background:#00804F"></i></button><button type="button" class="pv-sw" data-acc-btn="indigo" aria-label="인디고"><i style="background:#4F46E5"></i></button><button type="button" class="pv-sw" data-acc-btn="black" aria-label="검정"><i style="background:#171719"></i></button></span>
+<span class="pv-grp" id="pv-states"></span>
+<span class="pv-sp"></span><span class="pv-note">예시 데이터 · 스튜디오는 PC 기준</span>
+</div>
+<main class="pv-main"><div class="frame">
+
+<!-- SCR-T-1 -->
+<section class="screen" id="SCR-T-1" data-title="스튜디오 홈" data-states="기본|강의 없음">
+<div data-nav="studio"></div>
+<div class="wrap col g32">
+<div class="row"><h1 class="t3">내 강의</h1><span class="sp"></span><button class="btn md out" type="button" data-s="기본">이전 기수 복제하기</button><a class="btn md" href="#SCR-T-2">새 강의 만들기</a></div>
+<div data-s="기본" class="col g32">
+<section class="col g12">
+<h2 class="h2">지금 할 일</h2>
+<div class="grid k4">
+<a class="card col g4" href="#SCR-T-6"><p class="l1 c3">답변을 기다리는 질문</p><p class="t3 num">3건</p><span class="tlink l1">질문 보기</span></a>
+<a class="card col g4" href="#SCR-T-5"><p class="l1 c3">다음 라이브</p><p class="hl num">1월 19일 (화) 오후 8:00</p><span class="tlink l1">송출 화면 열기</span></a>
+<a class="card col g4" href="#SCR-T-4"><p class="l1 c3">공개를 기다리는 녹화본</p><p class="t3 num">1개</p><span class="tlink l1">확인하고 공개하기</span></a>
+</div>
+</section>
+<section class="col g12">
+<h2 class="h2">강의 목록</h2>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>강의</th><th>상태</th><th class="r">수강생</th><th class="r">결제 금액</th><th>개강</th><th></th></tr></thead>
+<tbody>
+<tr><td class="sb">Claude Code로 일 자동화하기 1기</td><td><span class="badge pos">판매중</span></td><td class="r">138명</td><td class="r">45,400,000원</td><td class="num">1월 12일</td><td><a class="tlink" href="#SCR-T-3">관리하기</a></td></tr>
+<tr><td class="sb">Claude Code로 일 자동화하기 2기</td><td><span class="badge">초안</span></td><td class="r">-</td><td class="r">-</td><td class="num">3월 9일</td><td><a class="tlink" href="#SCR-T-2">이어서 만들기</a></td></tr>
+<tr><td class="sb">MCP 서버 직접 만들기</td><td><span class="badge warn">심사중</span></td><td class="r">-</td><td class="r">-</td><td class="num">2월 16일</td><td><a class="tlink" href="#SCR-T-2">보기</a></td></tr>
+<tr><td class="sb">Claude로 시작하는 AI 활용 1기</td><td><span class="badge">종료</span></td><td class="r">96명</td><td class="r">14,400,000원</td><td class="num">2026년 5월 12일</td><td><a class="tlink" href="#SCR-T-3">관리하기</a></td></tr>
+</tbody></table></div>
+<p class="l2 c3">상태: 초안 · 심사중 · 반려 · 판매중 · 모집마감 · 종료 · 판매중지</p>
+</section>
+</div>
+<div data-s="강의 없음" class="empty"><p class="hl" style="color:var(--t1)">첫 강의를 만들어 보세요</p><p>강의 정보를 채우고 공개를 신청하면 운영자가 확인해요.</p><a class="btn" href="#SCR-T-2">새 강의 만들기</a></div>
+</div>
+</section>
+
+<!-- SCR-T-2 -->
+<section class="screen" id="SCR-T-2" data-title="강의 설정" data-states="기본|필수 항목 누락|결제 후 변경">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 2기</h2><span class="badge" style="align-self:flex-start">초안</span></div><div data-cmenu="SCR-T-2"></div></aside>
+<div class="main col g24">
+<div class="row"><h1 class="t3">강의 설정</h1><span class="sp"></span><a class="btn md out" href="public.html#SCR-P-2">소개 페이지 미리 보기</a><button class="btn md" type="button">공개 신청하기</button></div>
+<div class="note negb" data-s="필수 항목 누락"><b>공개를 신청하려면 3가지를 더 채워 주세요</b><br>강의 소개 · 환불 규정 · 레슨 1개 이상</div>
+<div class="note warn" data-s="결제 후 변경">이미 결제한 수강생이 있어요. 지금 가격이나 환불 규정을 바꿔도 기존 수강생 138명에게는 적용되지 않아요.</div>
+<div class="card col">
+<h2 class="hl">기본 정보</h2>
+<div><label class="lbl" for="t2-t">강의 제목</label><input class="field" id="t2-t" type="text" value="Claude Code로 일 자동화하기 2기"></div>
+<div><label class="lbl" for="t2-u">주소</label><input class="field" id="t2-u" type="text" value="doclass.kr/courses/claude-code-automation-2"><p class="help">제목으로 자동으로 만들었어요. 고칠 수 있어요.</p></div>
+<div data-s="기본|결제 후 변경"><label class="lbl" for="t2-d">강의 소개</label><textarea class="field" id="t2-d" rows="4">반복하던 업무 세 가지를 4주 동안 직접 자동화해 봐요.</textarea></div>
+<div data-s="필수 항목 누락"><label class="lbl" for="t2-d2">강의 소개</label><textarea class="field err" id="t2-d2" rows="4" aria-describedby="t2-de"></textarea><p class="help err" id="t2-de">강의 소개를 입력해 주세요.</p></div>
+<div><span class="lbl">대표 이미지</span><div class="thumb" style="max-width:320px">이미지 올리기</div></div>
+</div>
+<div class="card col">
+<h2 class="hl">가격</h2>
+<div class="row" style="align-items:flex-start">
+<div style="flex:1 1 200px"><label class="lbl" for="t2-p">정가</label><input class="field num" id="t2-p" type="text" inputmode="numeric" value="390,000원"></div>
+<div style="flex:1 1 200px"><label class="lbl" for="t2-e">얼리버드 가격 (선택)</label><input class="field num" id="t2-e" type="text" inputmode="numeric" value="290,000원"></div>
+</div>
+<div class="row" style="align-items:flex-start">
+<div style="flex:1 1 200px"><label class="lbl" for="t2-ed">얼리버드 종료 일시 (선택)</label><input class="field num" id="t2-ed" type="text" value="3월 2일 (화) 오후 11:59"></div>
+<div style="flex:1 1 200px"><label class="lbl" for="t2-eq">얼리버드 선착순 인원 (선택)</label><input class="field num" id="t2-eq" type="text" inputmode="numeric" value="50명"></div>
+</div>
+<p class="help" style="margin:0">종료 일시와 인원 중 먼저 채워지는 쪽에서 정가로 바뀌어요. 하나만 정해도 돼요.</p>
+</div>
+<div class="card col">
+<h2 class="hl">모집과 일정</h2>
+<div class="row" style="align-items:flex-start">
+<div style="flex:1 1 200px"><label class="lbl" for="t2-r1">모집 기간</label><input class="field num" id="t2-r1" type="text" value="2월 15일 ~ 3월 8일"></div>
+<div style="flex:1 1 120px"><label class="lbl" for="t2-r2">정원</label><input class="field num" id="t2-r2" type="text" inputmode="numeric" value="150명"></div>
+<div style="flex:1 1 160px"><label class="lbl" for="t2-r3">종료일</label><input class="field num" id="t2-r3" type="text" value="4월 1일 (목)"></div>
+</div>
+<p class="help" style="margin:0">수강생은 종료일로부터 6개월 동안 자료와 녹화본을 볼 수 있어요.</p>
+</div>
+<div class="card col g4">
+<h2 class="hl" style="margin-bottom:8px">환불 규정</h2>
+<p class="help err" data-s="필수 항목 누락" style="margin:0 0 4px">환불 규정을 골라 주세요.</p>
+<p class="l1 c3" style="margin-bottom:4px">어떤 방식이든 개강 전에는 전액 환불돼요.</p>
+<label class="chk"><input type="radio" name="rf"> 진행한 수업 비율만큼 빼고 환불</label>
+<label class="chk"><input type="radio" name="rf" checked> 1/3 전에는 2/3, 1/2 전에는 1/2 환불</label>
+<label class="chk"><input type="radio" name="rf"> 개강 후 7일 안에는 전액 환불</label>
+</div>
+<div class="row"><span class="sp"></span><button class="btn" type="button">저장하기</button></div>
+</div>
+</div>
+</section>
+
+<!-- SCR-T-3 -->
+<section class="screen" id="SCR-T-3" data-title="커리큘럼">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 1기</h2><span class="badge pos" style="align-self:flex-start">판매중</span></div><div data-cmenu="SCR-T-3"></div></aside>
+<div class="main col g20">
+<div class="row"><h1 class="t3">커리큘럼</h1><span class="sp"></span><button class="btn md out" type="button">챕터 추가하기</button><a class="btn md out" href="student.html#SCR-S-4">수강생 화면으로 보기</a></div>
+<p class="l1 c3">챕터와 레슨을 끌어서 순서를 바꿀 수 있어요.</p>
+<div class="list">
+<div class="li hd"><span>1. 시작하기</span><span class="sp"></span><button class="btn sm weak" type="button">레슨 추가하기</button></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">1-1. 준비물과 설치</a><span class="badge pos">공개</span><span class="badge acc">맛보기</span><span class="sp"></span><a class="btn sm weak" href="#SCR-T-4">편집하기</a></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">1-2. 첫 대화와 첫 자동화</a><span class="badge pos">공개</span><span class="sp"></span><span class="l2 c3">녹화본 공개됨</span><a class="btn sm weak" href="#SCR-T-4">편집하기</a></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">1-3. 프롬프트 다듬기</a><span class="badge pos">공개</span><span class="sp"></span><span class="badge warn">녹화본 공개 대기</span><a class="btn sm weak" href="#SCR-T-4">확인하기</a></div>
+<div class="li hd"><span>2. 보고서 자동화</span><span class="sp"></span><button class="btn sm weak" type="button">레슨 추가하기</button></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">2-1. 메모에서 보고서로</a><span class="badge pos">공개</span><span class="sp"></span><span class="l2 c3 num">라이브 1월 19일 (화) 오후 8:00</span><a class="btn sm" href="#SCR-T-5">라이브 시작하기</a></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">2-2. 내 양식에 맞추기</a><span class="badge acc">1월 21일 공개 예약</span><span class="sp"></span><span class="l2 c3 num">라이브 1월 21일 (목) 오후 8:00</span><a class="btn sm weak" href="#SCR-T-4">편집하기</a></div>
+<div class="li hd"><span>3. 메일 자동화</span><span class="sp"></span><button class="btn sm weak" type="button">레슨 추가하기</button></div>
+<div class="li"><span class="c4" aria-hidden="true">⠿</span><a href="#SCR-T-4" style="color:inherit;text-decoration:none">3-1. 메일 분류하기</a><span class="badge">초안</span><span class="sp"></span><button class="btn sm weak" type="button">라이브 일정 잡기</button><a class="btn sm weak" href="#SCR-T-4">편집하기</a></div>
+</div>
+<p class="note">수강생의 진도나 질문이 있는 레슨을 지우려고 하면 먼저 알려 드려요. 라이브 일정을 바꾸면 알림을 보내는 시각도 함께 바뀌어요.</p>
+</div>
+</div>
+</section>
+
+<!-- SCR-T-4 -->
+<section class="screen" id="SCR-T-4" data-title="레슨 편집기" data-states="녹화본 공개 대기|영상 없음|영상 처리 중|공개됨">
+<div class="nav"><a class="logo" href="#SCR-T-1"><i>Do</i>Class <span class="l2 c3 sb">스튜디오</span></a><a class="lk" href="#SCR-T-3">← 커리큘럼</a><span class="sp"></span><span class="l2 c3">오후 3:42에 저장했어요</span><a class="btn md out" href="student.html#SCR-S-5">수강생 화면으로 보기</a><button class="btn md" type="button">저장하기</button></div>
+<div class="wrap wide split">
+<div class="main col">
+<div><label class="lbl" for="t4-t">레슨 제목</label><input class="field" id="t4-t" type="text" value="1-3. 프롬프트 다듬기"></div>
+<div class="row g16" style="align-items:stretch">
+<div class="col g8" style="flex:1 1 320px;min-width:0">
+<label class="lbl" for="t4-b" style="margin:0">본문 (마크다운)</label>
+<textarea class="field" id="t4-b" rows="16" style="font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:20px;flex:1">### 조건을 붙여 다듬기
+
+결과가 마음에 들지 않으면 조건을 한 줄씩 붙여요.
+
+```
+파일 이름은 NFC로 정규화해 줘.
+```</textarea>
+<div class="row g8"><button class="btn sm weak" type="button">이미지 넣기</button><button class="btn sm weak" type="button">코드 블록</button></div>
+</div>
+<div class="col g8" style="flex:1 1 320px;min-width:0">
+<p class="lbl" style="margin:0">미리 보기</p>
+<div class="card col md" style="flex:1"><h3>조건을 붙여 다듬기</h3><p>결과가 마음에 들지 않으면 조건을 한 줄씩 붙여요.</p><div class="code"><span class="btn sm">복사</span>파일 이름은 NFC로 정규화해 줘.</div></div>
+</div>
+</div>
+</div>
+<aside class="side col">
+<div class="card col g4">
+<h2 class="hl" style="margin-bottom:8px">공개</h2>
+<label class="chk"><input type="radio" name="pb"> 초안으로 두기</label>
+<label class="chk"><input type="radio" name="pb" checked> 지금 공개하기</label>
+<label class="chk"><input type="radio" name="pb"> 공개 시각 예약하기</label>
+<label class="chk"><input type="checkbox"> 맛보기로 열어 두기</label>
+</div>
+<div class="card col g12">
+<h2 class="hl">영상</h2>
+<div data-s="녹화본 공개 대기" class="col g12"><div class="thumb">라이브 녹화본</div><div class="row g8"><span class="badge warn">공개 대기</span><span class="l2 c3 num">1시간 52분</span></div><button class="btn md full" type="button">녹화본 공개하기</button><p class="l2 c3">공개하면 수강생 138명에게 카카오톡 알림을 보내요.</p></div>
+<div data-s="영상 없음" class="col g12"><p class="b2 c3">아직 영상이 없어요. 라이브를 하면 녹화본이 자동으로 붙어요.</p></div>
+<div data-s="영상 처리 중" class="col g12"><div class="thumb">처리 중</div><div class="row g8"><span class="badge">처리 중</span><span class="l2 c3">몇 분 걸려요</span></div><div class="bar"><i style="width:40%"></i></div></div>
+<div data-s="공개됨" class="col g12"><div class="thumb">라이브 녹화본</div><div class="row g8"><span class="badge pos">공개</span><span class="l2 c3 num">1시간 52분</span></div><button class="btn md full weak" type="button">비공개로 바꾸기</button></div>
+<button class="btn md full out" type="button">영상 파일 올리기</button>
+</div>
+<div class="card col g12">
+<h2 class="hl">첨부 파일</h2>
+<div class="row"><span class="b2">practice-files.zip</span><span class="sp"></span><button class="btn sm weak" type="button">지우기</button></div>
+<button class="btn md full out" type="button">파일 추가하기</button>
+</div>
+</aside>
+</div>
+</section>
+
+<!-- SCR-T-5 -->
+<section class="screen" id="SCR-T-5" data-title="라이브 송출" data-states="점검|송출 중|연결 불안정|종료 확인">
+<div class="nav"><a class="logo" href="#SCR-T-1"><i>Do</i>Class <span class="l2 c3 sb">스튜디오</span></a><a class="lk" href="#SCR-T-3">← 커리큘럼</a><span class="sp"></span>
+<span class="badge" data-s="점검">시작 전</span><span class="badge live" data-s="송출 중|종료 확인">LIVE</span><span class="badge warn" data-s="연결 불안정">연결 불안정</span>
+<span class="l1 num" data-s="송출 중|연결 불안정|종료 확인">132명 시청 중 · 42:10</span>
+<button class="btn md" type="button" data-s="점검">라이브 시작하기</button><button class="btn md neg" type="button" data-s="송출 중|연결 불안정|종료 확인">라이브 끝내기</button></div>
+<div class="wrap wide split">
+<div class="main col g16">
+<h1 class="h2">2-1. 메모에서 보고서로</h1>
+<div class="note" data-s="점검">시작하기 전에 카메라와 마이크가 잘 나오는지 확인해 주세요. 수강생에게는 아직 보이지 않아요.</div>
+<div class="note warn" data-s="연결 불안정">인터넷 연결이 불안정해요. 수강생 화면이 끊길 수 있어요. 다른 프로그램을 닫거나 유선 연결을 써 보세요.</div>
+<div class="video"><span>공유하는 화면 미리 보기</span><div style="position:absolute;right:16px;bottom:16px;width:180px;aspect-ratio:16/10;border-radius:12px;background:#46474C;color:#DBDCDF;display:flex;align-items:center;justify-content:center;font-size:12px">카메라</div></div>
+<div class="card row" style="align-items:flex-end">
+<div style="flex:1 1 180px"><label class="lbl" for="t5-c">카메라</label><select class="field md" id="t5-c"><option>내장 카메라</option></select></div>
+<div style="flex:1 1 180px"><label class="lbl" for="t5-m">마이크</label><select class="field md" id="t5-m"><option>내장 마이크</option></select></div>
+<div class="row g8"><button class="btn md weak" type="button">카메라 끄기</button><button class="btn md weak" type="button">마이크 끄기</button><button class="btn md weak" type="button">공유 화면 바꾸기</button></div>
+</div>
+<p class="l1 c3">라이브를 끝내면 녹화본이 이 레슨에 비공개로 붙어요. 확인한 뒤 공개할 수 있어요.</p>
+</div>
+<aside class="side card col" style="min-height:560px">
+<h2 class="hl">채팅</h2>
+<div class="chat">
+<div class="row g8" style="flex-wrap:nowrap;align-items:flex-start"><p style="flex:1"><b>박지우</b> 화면 잘 보여요</p><button class="btn sm weak" type="button">지우기</button><button class="btn sm weak" type="button">채팅 막기</button></div>
+<div class="row g8" style="flex-wrap:nowrap;align-items:flex-start"><p style="flex:1"><b>최민서</b> 방금 프롬프트 다시 보여 주실 수 있나요?</p><button class="btn sm weak" type="button">지우기</button><button class="btn sm weak" type="button">채팅 막기</button></div>
+<div class="row g8" style="flex-wrap:nowrap;align-items:flex-start"><p style="flex:1"><b>김하늘</b> 됐어요! 보고서 초안이 나왔어요</p><button class="btn sm weak" type="button">지우기</button><button class="btn sm weak" type="button">채팅 막기</button></div>
+</div>
+<div class="row g8" style="flex-wrap:nowrap"><label class="sr" for="t5-msg">메시지</label><input class="field md" id="t5-msg" type="text" placeholder="강사로 메시지 보내기"><button class="btn md" type="button">보내기</button></div>
+</aside>
+</div>
+<div class="dim" data-s="종료 확인"><div class="modal col g16" role="dialog" aria-labelledby="t5-d"><h2 class="h2" id="t5-d">라이브를 끝낼까요?</h2><p class="b2 c3">132명이 보고 있어요. 끝내면 다시 시작할 수 없고, 녹화본이 레슨에 비공개로 붙어요.</p><div class="row" style="flex-wrap:nowrap"><button class="btn weak" type="button" style="flex:1">계속 진행하기</button><a class="btn neg" href="#SCR-T-4" style="flex:1">라이브 끝내기</a></div></div></div>
+</section>
+
+<!-- SCR-T-6 -->
+<section class="screen" id="SCR-T-6" data-title="질문 관리">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 1기</h2><span class="badge pos" style="align-self:flex-start">판매중</span></div><div data-cmenu="SCR-T-6"></div></aside>
+<div class="main col g20">
+<h1 class="t3">질문</h1>
+<div class="row"><div class="tags"><span class="badge acc">강사 답변 없음 3</span><span class="badge">해결 안 됨</span><span class="badge">전체</span><span class="badge">레슨별</span></div></div>
+<div class="list">
+<a class="li" href="student.html#SCR-S-8"><span class="badge warn">답변 대기</span><span class="sb">실행 허락을 매번 눌러야 하나요?</span><span class="sp"></span><span class="l2 c3">1-2 · 최민서 · 10분 전</span><span class="btn sm">답변하기</span></a>
+<a class="li" href="student.html#SCR-S-8"><span class="badge warn">답변 대기</span><span class="sb">회사 노트북에서도 되나요?</span><span class="sp"></span><span class="l2 c3">1-1 · 한도윤 · 2시간 전</span><span class="btn sm">답변하기</span></a>
+<a class="li" href="student.html#SCR-S-8"><span class="badge">수강생 답변 1</span><span class="sb">보고서 양식을 표로 받고 싶어요</span><span class="sp"></span><span class="l2 c3">1-3 · 박지우 · 어제</span><span class="btn sm">답변하기</span></a>
+</div>
+<div class="card col g4"><h2 class="hl" style="margin-bottom:8px">이전 기수 질문</h2><label class="chk"><input type="checkbox"> 다음 기수 수강생에게도 이 기수의 질문을 보여 주기</label></div>
+</div>
+</div>
+</section>
+
+<!-- SCR-T-7 -->
+<section class="screen" id="SCR-T-7" data-title="공지 관리" data-states="쓰기|게시 확인">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 1기</h2><span class="badge pos" style="align-self:flex-start">판매중</span></div><div data-cmenu="SCR-T-7"></div></aside>
+<div class="main col g20">
+<h1 class="t3">공지</h1>
+<div class="card col">
+<h2 class="hl">새 공지 쓰기</h2>
+<div><label class="lbl" for="t7-t">제목</label><input class="field" id="t7-t" type="text" value="3회차 수업 준비물을 알려 드려요"></div>
+<div><label class="lbl" for="t7-b">내용</label><textarea class="field" id="t7-b" rows="5">화요일 수업에서는 각자 쓰는 주간 보고서 양식이 필요해요.</textarea></div>
+<div class="row"><p class="l2 c3" style="flex:1 1 240px">올리면 수강생 138명에게 새 공지가 있다는 알림을 보내요.</p><button class="btn md" type="button">공지 올리기</button></div>
+</div>
+<div class="list">
+<div class="li"><span class="sb">첫 수업 녹화본을 올렸어요</span><span class="sp"></span><span class="l2 c3 num">1월 13일 · 알림 138명</span></div>
+<div class="li"><span class="sb">개강을 환영해요</span><span class="sp"></span><span class="l2 c3 num">1월 11일 · 알림 136명</span></div>
+</div>
+</div>
+</div>
+<div class="dim" data-s="게시 확인"><div class="modal col g16" role="dialog" aria-labelledby="t7-d"><h2 class="h2" id="t7-d">공지를 올릴까요?</h2><p class="b2 c3">수강생 138명에게 알림을 보내요. 올린 뒤에는 알림을 되돌릴 수 없어요.</p><div class="row" style="flex-wrap:nowrap"><button class="btn weak" type="button" style="flex:1">닫기</button><button class="btn" type="button" style="flex:1">공지 올리기</button></div></div></div>
+</section>
+
+<!-- SCR-T-8 -->
+<section class="screen" id="SCR-T-8" data-title="수강생 현황">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 1기</h2><span class="badge pos" style="align-self:flex-start">판매중</span></div><div data-cmenu="SCR-T-8"></div></aside>
+<div class="main col g20">
+<div class="row"><h1 class="t3">수강생</h1><span class="sp"></span><button class="btn md out" type="button">CSV로 내려받기</button></div>
+<div class="grid k4">
+<div class="card col g4"><p class="l1 c3">수강생</p><p class="t3 num">138명</p></div>
+<div class="card col g4"><p class="l1 c3">평균 라이브 출석</p><p class="t3 num">82%</p></div>
+<div class="card col g4"><p class="l1 c3">평균 진도</p><p class="t3 num">28%</p></div>
+</div>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>이름</th><th>휴대폰</th><th>등록일</th><th class="r">라이브 출석</th><th class="r">녹화본 시청</th><th class="r">진도</th><th>수강 기간</th><th>상태</th><th></th></tr></thead>
+<tbody>
+<tr><td class="sb">김하늘</td><td class="num">010-****-5678</td><td class="num">12월 28일</td><td class="r">2 / 2</td><td class="r">1 / 2</td><td class="r">30%</td><td class="num">2027년 8월 4일</td><td><span class="badge pos">수강중</span></td><td><button class="btn sm weak" type="button">기간 늘리기</button></td></tr>
+<tr><td class="sb">박지우</td><td class="num">010-****-2210</td><td class="num">12월 29일</td><td class="r">2 / 2</td><td class="r">2 / 2</td><td class="r">30%</td><td class="num">2027년 8월 4일</td><td><span class="badge pos">수강중</span></td><td><button class="btn sm weak" type="button">기간 늘리기</button></td></tr>
+<tr><td class="sb">최민서</td><td class="num">010-****-9034</td><td class="num">1월 3일</td><td class="r">1 / 2</td><td class="r">0 / 2</td><td class="r">10%</td><td class="num">2027년 8월 4일</td><td><span class="badge pos">수강중</span></td><td><button class="btn sm weak" type="button">기간 늘리기</button></td></tr>
+<tr><td class="sb">한도윤</td><td class="num">010-****-4471</td><td class="num">1월 4일</td><td class="r">0 / 2</td><td class="r">0 / 2</td><td class="r">0%</td><td class="num">-</td><td><span class="badge">환불</span></td><td></td></tr>
+</tbody></table></div>
+<section class="col g12">
+<h2 class="h2">레슨별 완료율</h2>
+<div class="list">
+<div class="li"><span style="flex:1 1 200px">1-1. 준비물과 설치</span><div class="bar" style="flex:1 1 160px"><i style="width:91%"></i></div><span class="l1 num">91%</span></div>
+<div class="li"><span style="flex:1 1 200px">1-2. 첫 대화와 첫 자동화</span><div class="bar" style="flex:1 1 160px"><i style="width:84%"></i></div><span class="l1 num">84%</span></div>
+<div class="li"><span style="flex:1 1 200px">1-3. 프롬프트 다듬기</span><div class="bar" style="flex:1 1 160px"><i style="width:77%"></i></div><span class="l1 num">77%</span></div>
+</div>
+</section>
+</div>
+</div>
+</section>
+
+<!-- SCR-T-9 -->
+<section class="screen" id="SCR-T-9" data-title="내 강의 매출">
+<div data-nav="studio"></div>
+<div class="wrap col g24">
+<div class="row"><h1 class="t3">매출</h1><span class="sp"></span><div><label class="sr" for="t9-p">기간</label><select class="field md" id="t9-p" style="width:200px"><option>2026년 12월 ~ 2027년 1월</option></select></div></div>
+<div class="grid k4">
+<div class="card col g4"><p class="l1 c3">결제</p><p class="t3 num">141건</p></div>
+<div class="card col g4"><p class="l1 c3">결제 금액</p><p class="t3 num">45,400,000원</p></div>
+<div class="card col g4"><p class="l1 c3">환불</p><p class="t3 num">3건 · 520,000원</p></div>
+<div class="card col g4"><p class="l1 c3">순매출</p><p class="t3 num">44,880,000원</p></div>
+</div>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>강의</th><th class="r">결제</th><th class="r">정가 합계</th><th class="r">얼리버드 할인</th><th class="r">쿠폰 할인</th><th class="r">결제 금액</th><th class="r">환불</th><th class="r">순매출</th></tr></thead>
+<tbody>
+<tr><td class="sb">Claude Code로 일 자동화하기 1기</td><td class="r">141건</td><td class="r">54,990,000원</td><td class="r">−5,000,000원</td><td class="r">−4,590,000원</td><td class="r">45,400,000원</td><td class="r">−520,000원</td><td class="r sb">44,880,000원</td></tr>
+</tbody></table></div>
+<p class="note">강사료와 지급 내역은 이 화면에 없어요. 운영자와 따로 정산해요.</p>
+</div>
+</section>
+
+<!-- SCR-T-10 -->
+<section class="screen" id="SCR-T-10" data-title="쿠폰" data-states="목록|쿠폰 만들기|이미 있는 코드|중지 확인">
+<div data-nav="studio"></div>
+<div class="wrap split">
+<aside class="side sm col"><div class="col g4"><p class="l2 c3">강의</p><h2 class="hl">Claude Code로 일 자동화하기 1기</h2><span class="badge pos" style="align-self:flex-start">판매중</span></div><div data-cmenu="SCR-T-10"></div></aside>
+<div class="main col g20">
+<div class="row"><h1 class="t3">쿠폰</h1><span class="sp"></span><button class="btn md" type="button" data-s="목록|중지 확인">쿠폰 만들기</button></div>
+<div class="card col" data-s="쿠폰 만들기|이미 있는 코드">
+<h2 class="hl">새 쿠폰</h2>
+<div data-s="쿠폰 만들기"><label class="lbl" for="t10-c">코드</label><input class="field" id="t10-c" type="text" placeholder="예) WELCOME"><p class="help">영문과 숫자로 4~20자. 수강생이 결제할 때 입력해요.</p></div>
+<div data-s="이미 있는 코드"><label class="lbl" for="t10-c2">코드</label><input class="field err" id="t10-c2" type="text" value="FRIEND30" aria-describedby="t10-e"><p class="help err" id="t10-e">이미 있는 코드예요. 다른 코드를 입력해 주세요.</p></div>
+<div class="row" style="align-items:flex-start">
+<div style="flex:1 1 180px"><span class="lbl">할인 방식</span><div class="row g8"><label class="chk"><input type="radio" name="ct" checked> 금액</label><label class="chk"><input type="radio" name="ct"> 비율</label></div></div>
+<div style="flex:1 1 180px"><label class="lbl" for="t10-v">할인 금액</label><input class="field num" id="t10-v" type="text" inputmode="numeric" value="30,000원"></div>
+</div>
+<div class="row" style="align-items:flex-start">
+<div style="flex:1 1 180px"><label class="lbl" for="t10-d">사용 기간</label><input class="field num" id="t10-d" type="text" value="12월 20일 ~ 1월 11일"></div>
+<div style="flex:1 1 180px"><label class="lbl" for="t10-n">쓸 수 있는 횟수</label><input class="field num" id="t10-n" type="text" inputmode="numeric" value="100번"></div>
+</div>
+<p class="help" style="margin:0">한 사람은 같은 코드를 한 번만 쓸 수 있어요. 얼리버드 가격에도 함께 적용돼요.</p>
+<div class="row"><span class="sp"></span><button class="btn md weak" type="button">닫기</button><button class="btn md" type="button">쿠폰 만들기</button></div>
+</div>
+<div class="tblw"><table class="tbl">
+<thead><tr><th>코드</th><th>할인</th><th>사용 기간</th><th class="r">사용</th><th>상태</th><th></th></tr></thead>
+<tbody>
+<tr><td class="sb">FRIEND30</td><td class="num">30,000원</td><td class="num">12월 20일 ~ 1월 11일</td><td class="r">64 / 100</td><td><span class="badge pos">사용중</span></td><td><button class="btn sm weak" type="button">중지하기</button></td></tr>
+<tr><td class="sb">ALUMNI20</td><td class="num">20%</td><td class="num">12월 20일 ~ 1월 11일</td><td class="r">30 / 30</td><td><span class="badge">모두 사용</span></td><td></td></tr>
+<tr><td class="sb">OPEN10</td><td class="num">10%</td><td class="num">12월 1일 ~ 12월 19일</td><td class="r">12 / 50</td><td><span class="badge">기간 종료</span></td><td></td></tr>
+<tr><td class="sb">TEAM50</td><td class="num">50,000원</td><td class="num">12월 20일 ~ 1월 11일</td><td class="r">4 / 20</td><td><span class="badge">중지</span></td><td></td></tr>
+</tbody></table></div>
+</div>
+</div>
+<div class="dim" data-s="중지 확인"><div class="modal col g16" role="dialog" aria-labelledby="t10-dl"><h2 class="h2" id="t10-dl">FRIEND30 쿠폰을 중지할까요?</h2><p class="b2 c3">중지하면 더 이상 쓸 수 없어요. 이미 결제한 64건은 그대로예요.</p><div class="row" style="flex-wrap:nowrap"><button class="btn weak" type="button" style="flex:1">닫기</button><button class="btn neg" type="button" style="flex:1">중지하기</button></div></div></div>
+</section>
+
+</div></main>
+<script src="mock.js"></script>
+</body>
+</html>

@@ -120,3 +120,53 @@ DoClass의 수수료율을 정할 때 비교할 수 있다.
 | 라지 | 160,000원 | 무제한 | 5% |
 
 PG 수수료는 별도이고 국내 결제 3.5%다. 정산은 월 1회, 익월 10일 지급이다.
+
+## 8. 디자인 참조 자료: 토스, 당근 SEED, 원티드 Montage
+
+조사일 2026-12-07. 화면 디자인과 목업은 이 세 가지를 참조한다. 각 사이트를 실제로 열어 확인한 내용이다.
+
+### 8.1 무엇을 어디서 가져오는가
+
+| 자료 | 쓸 수 있는 것 | 쓰면 안 되는 것 | 라이선스 |
+|---|---|---|---|
+| **원티드 Montage** (montage.wanted.co.kr, `@montage-ui/core` 4.x) | 토큰, 컴포넌트, 코드 전부. 데스크톱 웹의 글자 크기 체계와 그리드 | 원티드 로고, 워드마크, 브랜드 자산 | MIT. 상업적 이용·수정 가능 |
+| **당근 SEED Design** (seed-design.io, `@seed-design/react` 3.x) | 토큰, 컴포넌트, 코드 전부. 의미 기반 색 토큰 구조, 모바일 화면의 간격·글자 체계 | 당근 로고와 브랜드 자산, 당근 주황(`#ff6600`), 매너온도 같은 당근 고유 요소 | Apache-2.0. 상업적 이용·수정 가능 (고지 유지) |
+| **토스 랜딩페이지** (toss.im, tosspayments.com, business.toss.im) | 화면 구성 방식과 리듬을 패턴으로만 참고 | 문구, 이미지, 3D 그래픽, 로고, 토스 블루(`#0064FF`, `#3182f6`) | 해당 없음 (참고만) |
+| **토스 디자인 시스템 TDS** (tossmini-docs.toss.im) | 읽고 참고만. 회색 단계 구성 방식 | 코드, Figma 키트, 토큰 값 그대로 쓰기 | 비공개. 토스 앱 안 서비스에만 제한적으로 허용 |
+| **서체** | Pretendard, Wanted Sans (둘 다 SIL OFL) | Toss Product Sans (토스 전용) | |
+
+코드와 토큰의 바탕은 Montage나 SEED로 하고, 토스는 "어떻게 보이고 읽히는가"의 본보기로만 쓴다.
+
+### 8.2 토스 랜딩페이지에서 본 패턴
+
+- **한 화면에 한 메시지.** 큰 제목 하나와 실제 제품 화면 하나. 여백이 넓다.
+- **글자 크기 단계가 뚜렷하다.** 60 → 48 → 32 → 18px, 제목은 굵기 700.
+- **색을 거의 쓰지 않는다.** 흰 배경과 짙은 회색 글자가 대부분이고, 강조색은 로고와 제품 화면 안에만 나온다.
+- **글자는 순수한 검정이 아니다.** 짙은 남회색(`#191f28` 부근)을 쓰고, 회색은 차가운 톤으로 10단계다.
+- **토스페이먼츠·토스비즈니스의 구성**: 첫 화면(제목 + 주 버튼 + 보조 버튼) → 제품 블록 → 숫자 또는 고객사 → 사례 → 요금 → 시작 단계 → 자주 묻는 질문 → 마지막에 버튼 한 번 더.
+
+### 8.3 SEED와 Montage에서 가져올 체계
+
+- **색 토큰 이름**: 글자(fg) / 배경(bg) / 선(stroke) × 역할(brand, neutral, positive, warning, critical, informative) × 변형(solid, weak, subtle, muted). 배경은 기본 / 한 단계 아래 / 떠 있는 층 세 단계로 나눈다. (SEED)
+- **글자 크기 (데스크톱, Montage)**: Display 56/72 · 40/52 · 36/48, Title 32/44 · 28/38 · 24/32, Heading 22/30 · 20/28, Headline 18/26, Body 16/24 · 15/22, Label 14/20 · 13/18, Caption 12/16.
+- **그리드 (Montage)**: 12칸, 본문 최대 너비 1100px, 칸 사이 20px, 기준 너비 768 / 992 / 1200 / 1600.
+- **간격 (SEED)**: 4의 배수. 2, 4, 6, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 48, 56, 64. 화면 좌우 여백 16.
+- **모서리 (SEED)**: 2, 4, 6, 8, 10, 12, 16, 20, 24, 완전히 둥글게.
+- **움직임 (SEED)**: 50~300ms.
+
+### 8.4 DoClass에 적용할 방향 (제안)
+
+화면 문서(3번)의 디자인 시스템 절을 쓸 때 사용자와 정한다. 아래는 출발점이다.
+
+1. 흰 배경, 짙은 남회색 글자, 차가운 회색 10단계. 강조색은 하나만 두고 주 버튼과 진행 중 상태에만 쓴다.
+2. 강조색은 토스 블루, 당근 주황, 원티드 블루와 겹치지 않게 DoClass의 색을 따로 정한다.
+3. 서체는 Pretendard.
+4. 강의 소개 페이지는 토스페이먼츠의 구성을 따른다: 첫 화면 → 직접 해 보는 것 → 진행 방식 → 커리큘럼 → 강사 → 환불 → 자주 묻는 질문 → 마지막 신청 버튼.
+5. 강의실, 스튜디오, 운영자 화면은 Montage의 글자 체계와 12칸 그리드로 정돈한다.
+6. 컴포넌트는 Montage 또는 SEED 중 하나를 고른다. 기술 명세의 가안은 shadcn/ui였으므로 기술 명세를 고칠 때 함께 정한다.
+
+### 8.5 확인한 주소
+
+- 토스: toss.im, toss.im/career, toss.im/simplicity, toss.tech/design, tosspayments.com, business.toss.im, brand.toss.im, tossmini-docs.toss.im/tds-mobile
+- SEED: seed-design.io (`/foundations`, `/components`, `/llms.txt`), github.com/daangn/seed-design
+- Montage: montage.wanted.co.kr (`/docs/foundations`, `/docs/components`, `/docs/getting-started/terms-of-use`), github.com/wanteddev/montage-web, github.com/wanteddev/wanted-sans
